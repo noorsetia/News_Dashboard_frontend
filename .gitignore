@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.vite/
+.env
+.env.local
+.DS_Store
+.idea/
+npm-debug.log
+yarn-error.log
+package-lock.json
+```
