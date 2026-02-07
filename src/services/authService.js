@@ -1,6 +1,6 @@
 // Switch to backend-backed auth when server is available. Store token in localStorage under KEY_SESSION.
 
-const API_ROOT = import.meta.env.VITE_API_ROOT || 'http://localhost:4000'
+const API_ROOT = import.meta.env.VITE_API_ROOT || 'https://news-dashboard-backend-f4uf.onrender.com'
 const KEY_USERS = 'news_dashboard_users_v1' // kept for guest/local fallback (not used when backend present)
 const KEY_SESSION = 'news_dashboard_session_v1'
 
